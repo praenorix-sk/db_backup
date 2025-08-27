@@ -1,0 +1,28 @@
+sqlite_db:
+  type: sqlite
+  path: /home/arun/Documents/Extracurricular/db_backup/dummy.db
+
+postgres_db:
+  type: postgres
+  host: localhost
+  port: 5432
+  user: db_user
+  password: secret_password
+  dbname: my_database
+
+mysql_db:
+  type: mysql
+  host: localhost
+  port: 3306
+  user: db_user
+  password: secret_password
+  dbname: my_database
+
+s3:
+  bucket_name: your-s3-bucket-name
+  aws_access_key_id: YOUR_AWS_ACCESS_KEY_ID
+  aws_secret_access_key: YOUR_AWS_SECRET_ACCESS_KEY
+  region_name: us-east-1
+
+slack:
+  webhook_url: https://hooks.slack.com/services/T00000000/B00000000/XXXXXXXXXXXXXXXXXXXXXXXX
